@@ -14,14 +14,14 @@
 # 3. Textual Feedback
 ***
 * Users transcription will be filtered for feedback
-** Such as profanity, specific feedback based on the question and positivity 
+> * Such as profanity, specific feedback based on the question and positivity 
 * Users can view their transcription
 * User will see what the interviewer would be looking for in their answer
 
 # 4. Video Feedback
 ***
 * Users video will be fed into a facial recognition API additional feedback will be provided based on the information gathered
-** Such as  eye contact , body language and emotional recognition 
+> * Such as  eye contact , body language and emotional recognition 
 * Users can view their video recording of the answer
 
 # 5. Interview Prep
@@ -30,4 +30,4 @@
 * Users can view what interviewers all looking for in their answers
 * Users can view information about body language as it relates to interviews
 * Users can view other information related to the interview process 
-** Such as how to dress, when to show up and how else to prepare for the real interview  
+> * Such as how to dress, when to show up and how else to prepare for the real interview  
