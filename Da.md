@@ -1,0 +1,1 @@
+![Interview-Bot Schema](https://github.com/mike4344/Interview-Bot/blob/main/Database%20schema%20for%20interviewer.png)
