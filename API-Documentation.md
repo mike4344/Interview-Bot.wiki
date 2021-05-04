@@ -6,7 +6,7 @@
 # Feedback 
 * A logged in user can get feedback based on their answer to the interview question
 > * GET `api/feedback/<feedback_id>` (Getting the feedback from the backend)
-> * POST `api/feedback/<question_id>` (Sends back the answer information to be stored in the Feedback table)
+> * POST `api/feedback/` (Sends back the answer information to be stored in the Feedback table)
 > * DELETE `api/feedback/<feedback_id>` ( Deleting the feedback and the associated information)
 
 # Video
